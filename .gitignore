@@ -1,0 +1,16 @@
+# write it in one command (PowerShell)
+@"
+node_modules/
+npm-debug.log
+# .env
+.idea/
+.DS_Store
+
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+crash.log
+"@ > .gitignore
+
+
